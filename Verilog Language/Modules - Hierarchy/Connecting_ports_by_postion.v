@@ -14,7 +14,8 @@ module top_module (
     output out1,
     output out2
 );
-    
+// Given: module mod_a ( output, output, input, input, input, input ); 
+
     mod_a u_mod_a_position (out1, out2, a, b, c, d);
 
 endmodule

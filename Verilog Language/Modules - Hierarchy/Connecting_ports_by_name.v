@@ -21,6 +21,7 @@ module top_module (
     output out1,
     output out2
 );
+// Given module mod_a ( output out1, output out2, input in1, input in2, input in3, input in4); 
 
     mod_a u_mod_a_name (
         .in1(a), 
