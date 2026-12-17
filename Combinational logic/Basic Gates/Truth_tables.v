@@ -10,6 +10,8 @@ number    x3   x2   x1 	     f
 5 	       1	0 	1 	     1
 6 	       1	1 	0 	     0
 7 	       1	1 	1 	     1 
+
+See notes for truth table and simplification.
 */
 module top_module (
 	input x3,
